@@ -7,4 +7,4 @@
 5. [PUBLICATIONS](https://github.com/CIRCSE/LEMLAT3/wiki/5.-Publications): publications about LEMLAT
 
 
-Enjoy! :-)
+Enjoy! 😎
